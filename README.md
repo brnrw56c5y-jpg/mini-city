@@ -11,12 +11,12 @@
 
 ## 주소
 
-https://brnrw56c5y-jpg.github.io/mini-city-/
+https://brnrw56c5y-jpg.github.io/mini-city/
 
 ## 구조
 
 ```
-mini-city-/
+mini-city/
 ├─ index.html                 ← 화면 (필드맵 · 방 꾸미기)
 ├─ app.js                     ← Three.js 3D 장면 · 배치 · 공유 링크(압축)
 ├─ assets/og.png              ← 링크 미리보기 이미지
